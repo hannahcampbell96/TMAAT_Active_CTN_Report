@@ -3,7 +3,6 @@ from getEntities import *
 from subRoutines import *
 
 start_time = str(datetime.today().strftime('%H-%M-%S'))
-# print('Testing Git')
 # Collect all Marketing Edge Entities from APIs using threads 'cuz it's faster.
 
 args = processArguments()
